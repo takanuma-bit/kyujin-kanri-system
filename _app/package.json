@@ -1,0 +1,13 @@
+{
+  "name": "kyujin-app",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "求人票生成アプリ（ローカルMVP）",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest"
+  }
+}

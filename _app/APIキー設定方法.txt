@@ -1,0 +1,11 @@
+■ APIキーの設定方法
+
+1. このフォルダ（_app）に「.env」という名前のテキストファイルを作る
+2. 中身を次の1行にする（xxの部分を自分のキーに置き換え）
+
+ANTHROPIC_API_KEY=sk-ant-xxxxxxxxxxxxxxxxxxxxxxxx
+
+3. 保存する
+
+※ APIキーは https://console.anthropic.com/ で発行できます。
+※ .env は外部に共有しないでください（キーは秘密情報です）。

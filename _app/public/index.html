@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>求人票生成アプリ</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>求人票生成アプリ <span class="tag">MVP</span></h1>
+    <div id="status" class="status"></div>
+  </header>
+  <div class="layout">
+    <aside id="sidebar">
+      <div class="side-head">会社一覧</div>
+      <div id="companyList"></div>
+    </aside>
+    <main id="main">
+      <div id="empty" class="empty">← 左の一覧から会社を選んでください</div>
+      <section id="detail" class="hidden">
+        <h2 id="coName"></h2>
+
+        <div class="card">
+          <div class="card-head">
+            <span>素材（01_素材）</span>
+            <button id="genBtn" class="primary">この会社の求人票を生成</button>
+          </div>
+          <ul id="materials" class="materials"></ul>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span>求人票（02_完成）</span>
+            <select id="outputSel"></select>
+            <button id="pdfBtn">PDFにする</button>
+          </div>
+          <div id="preview" class="preview"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><span>質疑応答（RAの代わりに回答）</span></div>
+          <div id="chat" class="chat"></div>
+          <div class="ask-row">
+            <input id="question" type="text" placeholder="例：この職種の給与はいくら？">
+            <label class="rec"><input type="checkbox" id="record" checked> FAQに記録</label>
+            <button id="askBtn">質問</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

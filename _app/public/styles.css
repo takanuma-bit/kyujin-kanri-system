@@ -1,0 +1,56 @@
+:root{--navy:#0f3d5c;--blue:#1d6fa5;--line:#d7dee5;--bg:#f4f6f8;--req:#b45309}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;color:#1f2937;background:var(--bg)}
+header{background:var(--navy);color:#fff;padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+header h1{font-size:16px;margin:0;font-weight:700}
+.tag{font-size:11px;background:var(--blue);padding:2px 8px;border-radius:99px;margin-left:8px;vertical-align:middle}
+.status{font-size:12px;opacity:.9}
+.layout{display:flex;height:calc(100vh - 48px)}
+#sidebar{width:240px;background:#fff;border-right:1px solid var(--line);overflow:auto;flex-shrink:0}
+.side-head{padding:12px 16px;font-size:12px;color:#6b7280;border-bottom:1px solid var(--line)}
+.co{padding:12px 16px;cursor:pointer;border-bottom:1px solid #eef1f4}
+.co:hover{background:#f7f9fb}
+.co.active{background:#eef4f8;border-left:3px solid var(--blue)}
+.co .nm{font-weight:600;font-size:14px}
+.co .meta{font-size:11px;color:#6b7280;margin-top:2px}
+#main{flex:1;overflow:auto;padding:20px}
+.empty{color:#9aa3ad;text-align:center;margin-top:80px}
+.hidden{display:none}
+#coName{margin:0 0 14px;font-size:20px;color:var(--navy)}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:16px}
+.card-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;font-weight:600;color:var(--navy)}
+.card-head span{flex:1}
+button{background:#fff;border:1px solid var(--blue);color:var(--blue);padding:7px 14px;border-radius:7px;cursor:pointer;font-size:13px}
+button:hover{background:#eef4f8}
+button.primary{background:var(--blue);color:#fff}
+button.primary:hover{background:#155a87}
+button:disabled{opacity:.5;cursor:default}
+select{padding:6px 8px;border:1px solid var(--line);border-radius:6px;font-size:13px;max-width:240px}
+.materials{list-style:none;margin:0;padding:0}
+.materials li{padding:6px 0;border-bottom:1px solid #f0f2f5;font-size:13px;display:flex;justify-content:space-between}
+.materials li .sz{color:#9aa3ad;font-size:11px}
+.materials .none{color:#9aa3ad}
+.preview{border:1px solid #eef1f4;border-radius:8px;padding:6px 16px;max-height:560px;overflow:auto;background:#fff}
+.preview .head{background:var(--navy);color:#fff;padding:14px 18px;border-radius:8px;margin:10px 0}
+.preview .head .ti{font-size:16px;font-weight:700}
+.preview h2{font-size:15px;color:var(--navy);border-left:5px solid var(--blue);padding-left:10px;margin:18px 0 7px}
+.preview h3{font-size:13px;color:#15486b;margin:12px 0 4px}
+.preview table{width:100%;border-collapse:collapse;margin:6px 0}
+.preview th,.preview td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top;font-size:13px}
+.preview th{background:#eef4f8}
+.preview ul{margin:4px 0;padding-left:1.2em}
+.preview .quote{background:#f7f9fb;border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:6px;padding:10px 14px;margin:6px 0}
+.preview .muted{color:#6b7280;font-size:11px;border-top:1px solid #eef1f4;padding-top:8px;margin-top:14px}
+.preview .req{background:#fff7ed;color:var(--req);border:1px solid #fdba74;border-radius:3px;padding:0 5px;font-size:11px;font-weight:600}
+.preview .stop{background:#fef2f2;color:#b91c1c;border:1px solid #fca5a5;border-radius:3px;padding:0 5px;font-weight:700}
+.preview .placeholder{color:#9aa3ad;padding:20px;text-align:center}
+.chat{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.bubble{padding:8px 12px;border-radius:10px;font-size:13px;max-width:85%;white-space:pre-wrap;line-height:1.6}
+.bubble.q{background:var(--blue);color:#fff;align-self:flex-end}
+.bubble.a{background:#f1f4f7;align-self:flex-start;border:1px solid #e5e9ee}
+.ask-row{display:flex;gap:8px;align-items:center}
+.ask-row input[type=text]{flex:1;padding:8px 10px;border:1px solid var(--line);border-radius:7px;font-size:13px}
+.rec{font-size:12px;color:#6b7280;display:flex;align-items:center;gap:4px;white-space:nowrap}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#1f2937;color:#fff;padding:10px 18px;border-radius:8px;font-size:13px;z-index:10}
+.spin{display:inline-block;width:13px;height:13px;border:2px solid #fff;border-top-color:transparent;border-radius:50%;animation:s .7s linear infinite;vertical-align:middle;margin-right:6px}
+@keyframes s{to{transform:rotate(360deg)}}

@@ -1,0 +1,5 @@
+# 参考にするサイトのURLを1行ずつ貼ってください（#で始まる行はメモとして無視されます）
+# 例:
+# https://example.co.jp/            ← コーポレートサイト
+# https://example.co.jp/recruit/    ← 採用ページ
+# https://example.co.jp/interview/  ← 社員/社長インタビュー
